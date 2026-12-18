@@ -32,7 +32,7 @@ other/                             实测输出（distance.BMP / height.BMP / di
 Zynq-7020（PS7 + PL）、Verilog HDL、Vivado Block Design、Vitis 裸机 C、AXI VDMA / VTC / AXI4-Stream、OV5640 DVP + SCCB、Census 立体匹配、二值化与边界提取、舵机 PWM、UART
 
 ## 说明
-
+算法本身效果并不完美，主要问题在于双路摄像头数据同步采集触发以及匹配的问题。
 仓库完整保留了 Vivado / Vitis 的工程目录与构建产物（`.runs`、`.cache`、`.gen`、`.Xil`、`.ip_user_files` 等）以及历史编译日志，因此体积较大。**只需要源码时**，直接取以下两处即可：
 
 - `vivado/eternal_water_v10.srcs/`（Block Design、约束与 IP）
